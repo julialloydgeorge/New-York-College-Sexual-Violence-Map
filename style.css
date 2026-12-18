@@ -1,0 +1,90 @@
+
+/*********************************************************************
+ LOADS IN A NICE RESET TO ENSURE ALL BROWSERS HAVE THE SAME BASE STYLES
+*********************************************************************/
+@import url('https://cdnjs.cloudflare.com/ajax/libs/normalize/7.0.0/normalize.min.css');
+
+/*********************************************************************
+  YOUR MOBILE/BASE STYLES GO HERE
+*********************************************************************/
+
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+
+    font-size: 22px;
+    font-family: Georgia;
+    font-weight: 400;
+    text-align: left;
+}
+
+
+body{
+    background-color: whitesmoke;
+}
+
+figure{
+    max-width: 600px;
+    margin: auto;
+}
+
+img{
+    padding: 15px;
+    max-width: 100%;
+    margin: auto;
+}
+
+.container{
+    margin: auto;
+    max-width: 600px;
+}
+
+h2{
+    color: black;
+}
+
+h6{
+    margin: auto;
+}
+
+div.chart{
+    max-width: 680px;
+    background-color: white;
+    padding: 10px;
+}
+
+figcaption{
+    font-size: 14px;
+    text-align: center;
+}
+
+.subhed{
+    font-size: 20px;
+}
+
+/*********************************************************************
+  YOUR TABLET/DESKTOP STYLES GO HERE
+*********************************************************************/
+@media(min-width: 681px) {
+
+    body{
+        background-color: whitesmoke;
+        }
+
+    .container{
+        margin: auto;
+    }
+
+
+}
+
+/*********************************************************************
+  YOUR DESKTOP-ONLY STYLES GO HERE
+*********************************************************************/
+@media(min-width: 729px) {
+    /* Any adjustments for desktop and larger go here.
+    Note these styles will be applied to anything 729px or larger -- so desktop */
+}
